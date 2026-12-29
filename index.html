@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Iban ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Love Emojis -->
+    <div class="floating-love">
+        <span>💋</span>
+        <span>😘</span>
+        <span>🫂</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💋</span>
+        <span>🫂</span>
+        <span>😘</span>
+        <span>❤️</span>
+        <span>💕</span>
+    </div>
+
+    <!-- Login Page -->
+    <div class="login-box">
+        <div class="heart">❤️</div>
+        <h1>A Little Surprise For Iban</h1>
+        <p>A special birthday surprise is waiting for you...</p>
+
+        <p class="password-hint">
+            Hint: A word I use very often! ❤️
+        </p>
+
+        <input type="password" id="pin" placeholder="Enter Secret Password">
+
+        <button onclick="unlock()">Unlock My Surprise ✨</button>
+        <p id="message"></p>
+    </div>
+
+    <!-- Welcome Page -->
+    <div class="welcome-box" id="welcome" style="display:none;">
+
+        <div class="heart">❤️</div>
+        <h1>Happy Birthday, My Iban! 🐠</h1>
+
+        <p>
+            Unna evlo pudikkum nu words-la explain panna mudiyala.
+            I honestly can't explain how much you mean to me. 🥹
+            <br><br>
+
+            It's your first birthday as my lover,
+            and that makes this birthday even more special for me. ❤️
+            <br><br>
+
+            Once again, Happy Birthday, loosu! 💗
+            <br><br>
+
+            I hope this little surprise makes you smile.
+            Enjoy your day, my favourite person! 🐣
+        </p>
+
+        <button onclick="showGifts()">Open Your Surprise 🎁</button>
+    </div>
+
+    <!-- Gifts Page -->
+    <div class="gifts-box" id="gifts" style="display:none;">
+
+        <div class="heart-decoration">💗 ✨ 💕 ✨ 💗</div>
+
+        <h1>2 Little Surprises For You! 🎁</h1>
+
+        <p>
+            Each gift has a little piece of my love.
+            Open them one by one, babe! 🥹❤️
+        </p>
+
+        <div class="gift-container">
+            <button onclick="openGift(1)">📸</button>
+            <button onclick="openGift(2)">💌</button>
+        </div>
+
+        <p class="gift-note">Psst... Open both gifts! 🤭💗</p>
+
+        <button onclick="openGame()">Play Our Love Game 🎮❤️</button>
+    </div>
+
+    <!-- Gift 1: Photo Gallery -->
+    <div class="gallery-box" id="gallery" style="display:none;">
+
+        <div class="heart">❤️ 📸</div>
+
+        <h1>Our Beautiful Journey 🥹</h1>
+        <p>Three pictures, three special memories! ❤️</p>
+
+        <div class="memory-card">
+            <img src="images/photo1.jpeg" alt="Our First Picture as Friends">
+
+            <h2>📸 Where It All Started</h2>
+
+            <p>
+                Appo nee enakku just friend mattum dhaan.
+                But enakku theriyamale, nee en life-la
+                konjam konjama special person-ah maaritta. ❤️
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <img src="images/photo2.jpeg" alt="Our First Picture as Lovers">
+
+            <h2>💗 Our First Picture as Lovers</h2>
+
+            <p>
+                Indha photo romba special.
+                Because indha time nee en friend mattum illa,
+                en lover. Un girlfriend-ah un kooda edutha
+                first photo! 🥹❤️
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <img src="images/photo3.jpeg" alt="Our Recent Picture">
+
+            <h2>🫂 Still Choosing You</h2>
+
+            <p>
+                Namma first photo edutha naal-la irundhu
+                ippo varaikkum namma journey beautiful-ah
+                poitu irukku. Innum neraya memories un kooda
+                create pannanum, babe! ❤️
+            </p>
+        </div>
+
+        <div class="gallery-ending">
+            <h2>Our Story, Our Love! 💋</h2>
+
+            <p>
+                From strangers to friends,
+                from friends to lovers...
+                and hopefully, lovers for a lifetime. ❤️
+            </p>
+
+            <h2>Love You, Iban! 🥹💗</h2>
+        </div>
+
+        <button onclick="backToGifts()">⬅ Back to Gifts 🎁</button>
+    </div>
+
+    <!-- Gift 2: Love Story -->
+    <div class="letters-box" id="letters" style="display:none;">
+
+        <div class="heart">❤️</div>
+
+        <h2>Our Love Story 🫶🏻</h2>
+
+        <p>
+            From strangers to friends,
+            from friends to lovers... 🥹❤️
+        </p>
+
+        <button onclick="openLetter(1)">Read Our Story 💌</button>
+
+        <div id="letter-content"></div>
+
+        <button onclick="backToGifts()">⬅ Back to Gifts 🎁</button>
+    </div>
+
+    <!-- Love Game -->
+    <div class="game-box" id="game" style="display:none;">
+
+        <h1>❤️ Love Challenge ❤️</h1>
+
+        <p>
+            Ready to play, Iban?
+            Let's see how well you know us! 🤭
+        </p>
+
+        <button onclick="startGame()">Start Game 🎮</button>
+
+        <div id="game-content"></div>
+    </div>
+
+    <!-- Final Birthday Wish -->
+    <div class="final-wish-box" id="final-wish" style="display:none;">
+
+        <div class="heart-decoration">💗 ✨ 💕 ✨ 💗</div>
+
+        <h1>My Final Words For You, Iban! 🥹❤️</h1>
+
+        <div class="final-message">
+
+            <p>Iban... ❤️</p>
+
+            <p>One thing mattum eppovume nyabagam vachikko, babe. Unakku naan oruthi mattum dhaan iruppen. Don't be scared of anything. Ailey will always be with you. 🥹❤️</p>
+
+            <p>Nethu kooda nee ketta la, "Enna nalla paathupiya?" nu. Of course, babe! I'll take care of you so well. Unna happy-ah vachirukka ennaala mudinja ellame pannuven. 🥺💗</p>
+
+            <p>Ippo naan V2-ku bayapadren. But honestly, enakku adha eppadi handle panrathunu kooda theriyala. Please, adha vachikittu namma sanda podathala, babe? Whatever happens, I'll always stand by your side. Adha mattum marandhuradha. ❤️</p>
+
+            <p>I'll always be there for you, no matter what happens. Unna eppovume happy-ah vachiruppen. That's my promise! 🫂❤️</p>
+
+            <p>Nethu kooda namma sandai pottom. But nee pannadhu thappu illai la? Sometimes things happen, babe. Let's not fight over these things. 🥺</p>
+
+            <p>Andha skirt matter-um... Naan en friend-ah edukka sollama nenachen. Apram vendam, nammale eduthukkalam nu thonuchu. So namma rendu perum serndhu poi eduthukkalam nu nenachen.</p>
+
+            <p>Enakku konjam kashtama dhaan irukku. Naan kudukkaadha nee podanum nu sonnen, but things didn't happen that way. I'm sorry, babe. Please don't misunderstand me. 🥺❤️</p>
+
+            <p>Unakku enna panna thonutho panulaa naa iruken. I'll always support you and stand with you.</p>
+
+            <p>One more thing, I really wish you to achieve all your goals. Unnodha dreams ellame nijam aaganum. I want to see you succeed in everything. Always be happy, keep smiling and never give up! ❤️</p>
+
+            <p>I want to be with you not just today, but for a lifetime. 🥹</p>
+
+            <h2>Once again, Happy Birthday, my Iban! 🎂❤️</h2>
+
+            <p>Unlimited hugs and kisses are waiting for you! 💋🫂</p>
+
+            <h2>Love you so much, babe. Always yours! ❤️</h2>
+
+            <!-- Birthday Kiss Video -->
+            <div class="birthday-kiss">
+
+                <h2>One Last Surprise For You! 💋</h2>
+
+                <p>Close your eyes and get a birthday kiss from me! 😘❤️</p>
+
+                <video width="100%" controls>
+                    <source src="videos/kiss.mp4" type="video/mp4">
+                </video>
+
+                <h2>Muahhh! 💋 Love You, Iban! ❤️</h2>
+
+            </div>
+
+        </div>
+
+        <div class="heart-decoration">💋 🫂 💗 🥹 💗</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
